@@ -1,0 +1,24 @@
+# Python e ambientes virtuais
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Dados originais da UCI HAR (mantidos localmente; não enviar ao GitHub)
+/train/
+/test/
+/data/raw/
+
+# Metadados e arquivos locais do sistema/editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Arquivos temporários
+*.log
+
+# Arquivos originais da distribuição UCI (consulte data/README.md)
+/README.txt
+/activity_labels.txt
+/features_info.txt

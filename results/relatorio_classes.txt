@@ -1,0 +1,12 @@
+               precision    recall  f1-score   support
+
+     Caminhar     0.9626    0.9859    0.9741       496
+ Subir escada     0.9383    0.9682    0.9530       471
+Descer escada     0.9822    0.9214    0.9509       420
+      Sentado     0.9400    0.8941    0.9165       491
+        Em pé     0.8720    0.9474    0.9081       532
+      Deitado     0.9961    0.9534    0.9743       537
+
+     accuracy                         0.9457      2947
+    macro avg     0.9485    0.9451    0.9461      2947
+ weighted avg     0.9475    0.9457    0.9459      2947
